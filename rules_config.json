@@ -1,0 +1,47 @@
+{
+  "app_name": "TSLA23T Trading Rules System",
+  "version": "4.0",
+  "developed_by": "TSLA23T",
+  "theme": "dark cyber neon",
+  "default_counters": [
+    "TSLA",
+    "RKLB",
+    "NVDA",
+    "PLTR"
+  ],
+  "signals": [
+    "GAP UP",
+    "GAP DOWN",
+    "BB反彈",
+    "BB反跌",
+    "RSI背離",
+    "MACD",
+    "老王5/10/20",
+    "強于大盤",
+    "弱于大盤"
+  ],
+  "live_price_api": "yfinance / Yahoo Finance polling",
+  "domain_status": "deployment guide included; domain purchase/hosting not included automatically",
+  "default_chart": "Daily",
+  "chart_modes": {
+    "Daily": [
+      "MA5",
+      "MA10",
+      "MA20",
+      "MA50",
+      "MA60",
+      "MA240"
+    ],
+    "Weekly": [
+      "10W_MA",
+      "30W_MA",
+      "40W_MA"
+    ],
+    "Yearly": [
+      "MA50",
+      "MA240",
+      "Major_Peak_252D",
+      "Major_Bottom_252D"
+    ]
+  }
+}
